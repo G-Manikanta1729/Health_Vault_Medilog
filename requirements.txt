@@ -1,0 +1,8 @@
+Flask
+gunicorn
+groq
+PyPDF2
+qrcode
+Pillow
+python-dotenv
+requests
